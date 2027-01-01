@@ -12,7 +12,7 @@ class TestStudentManager(unittest.TestCase):
     def test_add_student(self):
         result = student_manager.add_student("Sara", 123)
 
-        self.assertEqual(result, "Student added successfully!")
+        self.assertEqual(result, "Student added successfully")
         self.assertEqual(len(student_manager.students), 1)
 
     def test_list_students(self):
